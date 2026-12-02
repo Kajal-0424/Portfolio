@@ -12,10 +12,7 @@ function About() {
         </h2>
 
         <p className="text-gray-300 leading-8 text-lg">
-          I am a B.Tech CSE student passionate about web
-          development and UI design. Currently learning
-          React, JavaScript, and backend development while
-          building real-world projects.
+          I’m a Computer Science Engineering student passionate about Software Development, Full-Stack Engineering, and AI. I build practical, scalable applications that combine modern technology with meaningful user experiences.
         </p>
 
       </div>

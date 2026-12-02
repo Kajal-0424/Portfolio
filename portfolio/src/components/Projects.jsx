@@ -23,7 +23,7 @@ const createProjectImage = (title, accent, accentTwo, theme = 'generic') => {
       <circle cx="546" cy="220" r="92" fill="rgba(255,255,255,0.2)" />
       <path d="M512 220l26 26 58-70" stroke="#f8fafc" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" />
     `
-  } else if (normalizedTitle.includes('emotion') || normalizedTitle.includes('guard')) {
+  } else if (normalizedTitle.includes('emotion') || normalizedTitle.includes('guard') || normalizedTitle.includes('soul')) {
     artwork = `
       <circle cx="248" cy="232" r="92" fill="rgba(255,255,255,0.18)" />
       <path d="M248 154c32 0 58 24 58 58 0 32-26 58-58 58-32 0-58-26-58-58 0-32 26-58 58-58z" stroke="#f8fafc" stroke-width="16" fill="none" />
@@ -103,12 +103,12 @@ const projects = [
     ],
   },
   {
-    title: 'EmotionGuard AI',
+    title: 'Soul Care AI',
     description:
       'An AI-powered depression risk assessment system that analyzes user text entries and speech transcripts using NLP and machine learning techniques to identify emotional health risk levels.',
     github: 'https://github.com/Kajal-0424/EmotionGuard-AI',
-    demo: '',
-    image: createProjectImage('EmotionGuard AI', '#0f766e', '#6366f1', 'ai'),
+    demo: 'https://soul-care-one.vercel.app/',
+    image: createProjectImage('Soul Care AI', '#0f766e', '#6366f1', 'ai'),
     category: 'AI / Machine Learning Project',
     techStack: ['Python', 'Django', 'Machine Learning', 'NLP',],
     features: ['Text-based emotion analysis', 'Depression risk prediction', 'NLP based sentiment analysis', 'Risk classification (Low, Medium, High)'],
